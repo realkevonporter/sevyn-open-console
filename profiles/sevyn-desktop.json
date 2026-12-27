@@ -1,0 +1,14 @@
+{
+  "name": "sevyn-desktop",
+  "form_factor": "Desktop",
+  "width": 1920,
+  "height": 1080,
+  "fps_target": 60,
+  "memory_mb": 8192,
+  "bandwidth_gb_s": 200.0,
+  "fill_gpix_s": 60.0,
+  "has_gamepad": true,
+  "has_touch": false,
+  "has_keyboard_mouse": true,
+  "owner_upgradeable": true
+}

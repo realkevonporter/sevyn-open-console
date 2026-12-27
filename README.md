@@ -11,7 +11,7 @@ SevynOS as the open console platform replacing locked console programs — no ce
 > — Kevon Porter, 2026-12-26
 
 **Replaces:** Licensed console programs (PlayStation / Xbox / Nintendo certification, devkits, NDAs, 30% platform cut)
-**Status:** Building — SevynOS itself; console-shaped platform work planned
+**Status:** Building — platform as code: profiles, validator, QA checklist, economics model implemented
 
 ## Better, measurably
 
@@ -26,6 +26,28 @@ The replacement for a licensed console program is not a compile target — it is
 - **Open store:** all apps through the Sevyn Store, official apps carry an authenticity badge — trust by badge, not gate. Developers publish as individual or company with Sevyn ID; no concept approval.
 - **Console-shaped engineering** in the engine (platform abstraction, certification-shaped behaviors, Series S-class perf profile, packaging) without the engine core ever depending on a console SDK.
 - Honest split: shipping on PlayStation/Xbox/Nintendo remains a platform-holder business decision; this repo is the open alternative, not a port.
+
+## Implemented increment (2026-12-26)
+
+The platform's promises as executable code in `src/lib.rs`:
+
+- **Console profiles as config** (`profiles/*.json`): desktop /
+  handheld / TV — resolution, fps, memory, input, owner-upgradeable —
+  with a validator that rejects incoherent profiles using itemized
+  bandwidth/fill-rate math (a handheld profile claiming 4K120 fails with
+  numbers, tested).
+- **QA checklist as code** (`docs/QA.md`): certification-shaped checks
+  (signed bundle, input coverage, suspend/resume, profile switch,
+  offline, no kernel anti-cheat, no DRM, frame budget) as a developer
+  self-check that earns a badge and blocks nothing — trust by badge.
+- **Economics model** (`docs/ECONOMICS.md`): published inputs, console
+  figures labelled illustrative. $30 x 10k units: Sevyn keeps $264k
+  (88%, $0 fixed, patch in ~10 min) vs illustrative console $205k (70%,
+  $5k fixed, patch ~14 days). Break-even 0 vs 239 units.
+
+Honest trailing axis: installed base (~94M PS5 / ~176M Switch family /
+~35M Xbox Series vs ~zero). Better economics on zero users is zero
+dollars today; the bet compounds over a decade.
 
 ## Proof criteria
 

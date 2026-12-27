@@ -1,0 +1,14 @@
+{
+  "name": "sevyn-handheld",
+  "form_factor": "Handheld",
+  "width": 1280,
+  "height": 720,
+  "fps_target": 60,
+  "memory_mb": 4096,
+  "bandwidth_gb_s": 60.0,
+  "fill_gpix_s": 8.0,
+  "has_gamepad": true,
+  "has_touch": true,
+  "has_keyboard_mouse": false,
+  "owner_upgradeable": true
+}
