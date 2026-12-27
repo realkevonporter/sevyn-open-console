@@ -81,6 +81,17 @@ Sister replacement repos live under
 [github.com/realkevonporter](https://github.com/realkevonporter) with the
 `sevyn-` prefix.
 
+## Round 2 (2026-12-27): saves, achievements, suspend/resume, platform QA
+
+`src/platform.rs` — save slots with CRC-32 integrity (single-byte corruption
+detected), versioned format with v1->v2 migration and future-version refusal,
+atomic write-temp-rename store with `.bak` fallback, achievements with
+progress targets and exactly-once unlock (idempotent re-recording),
+suspend/resume lifecycle state machine (illegal transitions rejected, saves
+only writable while Running, suspended time tracked), and 7 platform QA
+checks composing with round-1 `run_qa`, passing on desktop/handheld/TV
+profiles. 9 tests.
+
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE). Adopted open libraries keep

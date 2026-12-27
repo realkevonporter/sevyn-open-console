@@ -25,6 +25,8 @@
 //! Shipping on PlayStation/Xbox/Nintendo remains a platform-holder
 //! business decision; this is the open alternative, not a port.
 
+pub mod platform;
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum FormFactor {
     Desktop,
