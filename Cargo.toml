@@ -1,0 +1,8 @@
+[package]
+name = "sevyn-open-console"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Open console platform as code: device profiles, perf-budget validator, QA checklist evaluation, developer economics model. No certification gate, no devkit, no NDA."
+
+[dependencies]

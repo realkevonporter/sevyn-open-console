@@ -1,0 +1,14 @@
+{
+  "name": "sevyn-tv",
+  "form_factor": "Tv",
+  "width": 3840,
+  "height": 2160,
+  "fps_target": 60,
+  "memory_mb": 8192,
+  "bandwidth_gb_s": 320.0,
+  "fill_gpix_s": 110.0,
+  "has_gamepad": true,
+  "has_touch": false,
+  "has_keyboard_mouse": false,
+  "owner_upgradeable": true
+}
